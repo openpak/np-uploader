@@ -18,5 +18,5 @@ data, `ff` malformed. Replies are always HTTP 200 with `Content-Length`.
 Limits (OpenPak's choice, enforced by the title-storage core as the `np-messages` policy): 1 MiB per attachment, 16 MiB and 200 attachments per account. The owner downloads and deletes; anyone the
 core allows to interact with the owner (no block either way) may download by reference. No expiry yet.
 
-Request shape: recovered from VSH (`firmware_fn`, `firmware_fn`). Reply field names: recovered from the firmware parsers. Result codes,
+Request shape and reply field names match observed console protocol traffic. Result codes,
 reference format and the download host: assumptions.
